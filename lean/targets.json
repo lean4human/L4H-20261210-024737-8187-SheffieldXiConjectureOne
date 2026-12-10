@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-024737-8187-SheffieldXiConjectureOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $r,c$ be nonnegative integers. A graph is $(r,c)$-triangle-regular if the open neighborhood of every vertex has exactly $r$ vertices and induces exactly $c$ edges. If a finite nonempty simple $(r,c)$-triangle-regular graph exists, must there be a Cayley graph of a finite abelian group that is $(r,c)$-triangle-regular for the same pair $r,c$?",
+          "title": "Sheffield–Xi Conjecture 1 on abelian Cayley realizations of triangle-regular graphs",
+          "value": "The conjecture asks whether finite abelian groups suffice to realize every pair of vertex degree and per-vertex triangle count that can occur in a graph. Such a transfer would turn restrictions on symmetric subsets of abelian groups into restrictions on arbitrary graphs."
+        },
+        "zh": {
+          "statement": "设 $r,c$ 为非负整数。如果图中每个顶点的开邻域恰有 $r$ 个顶点，且诱导出恰好 $c$ 条边，就称该图为 $(r,c)$-三角正则图。若存在有限非空的简单 $(r,c)$-三角正则图，是否必存在某个有限阿贝尔群的凯莱图，使它对同一对参数 $r,c$ 也是 $(r,c)$-三角正则图？",
+          "title": "Sheffield–Xi 猜想 1：三角正则图的阿贝尔凯莱实现",
+          "value": "猜想询问有限阿贝尔群是否足以实现一般图中可出现的每一对顶点度数与逐顶点三角形数。若成立，阿贝尔群中对称子集的限制就能用于一般图。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Nathan S. Sheffield",
+          "Zoe Xi"
+        ],
+        "locator": "arXiv:2507.14473v1, §1.1, Conjecture 1, printed and PDF p. 2. See §1, p. 1, for triangle regularity and §4, p. 5, for the finite abelian Cayley setting and the restatement.",
+        "path": "README.md",
+        "prior_credit": "Caro and Mifsud give a planar (5,5)-constant graph in Figure 5 and a restriction for circulants in Theorem 6. Hak, Kozerenko, Lohvynov and Yarosh identify the icosahedron as a (5,5)-constant graph in Appendix A of arXiv:2602.23517v2.",
+        "revision": "66e7e1fbd13a3d87030b4dfd19231f04b16673b9",
+        "sha256": "32a6149282b6a6eb22f8ac509850a44e5b80b4ef0c8db9a175f7f76b23706e1a"
+      },
+      "state": "preparing",
+      "target_digest": "9281f70b9c190cec34c186b5b123d658a2d49882c77403ad12be8ba707f1b610"
+    }
+  }
 }
