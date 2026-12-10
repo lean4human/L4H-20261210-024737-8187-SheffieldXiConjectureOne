@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The universal natural-number range includes zero parameters, and no hidden lower or positivity bound narrows the source question.",
+      "clause": "conjecture-implication",
+      "conclusion": "The consequent asks for an abelian Cayley graph with the same ordered pair r,c, preserving the direction of the original implication.",
+      "definitions": "The same (r,c)-triangle-regular predicate is used on both sides, with the Cayley graph as the specified realization class.",
+      "dependencies": "The frozen README supplies the exact excerpt. Its scope follows the paper’s Conjecture 1 and its Section 4 restatement, and the Lean fragment is the complete frozen declaration.",
+      "hypotheses": "The antecedent uses the finite nonempty simple graph convention of the archived statement. The source asks for existence of a graph realizing the pair, and uses finite abelian groups for the Cayley conclusion.",
+      "nonvacuity": "The pinned result later instantiates r=5 and c=5 with the twelve-vertex icosahedral witness, confirming that the reviewed implication has a concrete antecedent.",
+      "quantifiers": "The paper implication is lifted to every r and c in ℕ, and the antecedent and consequent retain their existential graph and group witnesses.",
+      "scope_and_credit": "Sheffield and Xi receive proposal credit at the cited paper location. The target records the complete conjecture, while the refutation credit belongs to the fixed upstream result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At r = 0 the neighbor set is empty and its induced edge count is zero. At c = 0 the open neighborhood induces no edges, including when r is positive.",
+      "clause": "triangle-regular-definition",
+      "conclusion": "The conjunction equates neighborhood cardinality to r and induced edge cardinality to c, preserving both local counts.",
+      "definitions": "G.neighborSet v is the open neighborhood, and G.induce of that set has an unordered edgeSet whose Nat.card counts each induced edge once.",
+      "dependencies": "The exact Lean body is present in frozen Target.lean and is also mirrored by triangleRegular in the pinned upstream declaration.",
+      "hypotheses": "G is a SimpleGraph, so the graph is undirected and simple. The parameters r and c are natural numbers and therefore nonnegative.",
+      "nonvacuity": "The fixed icosahedral certificate proves both cardinality equalities at all twelve vertices for r=5 and c=5.",
+      "quantifiers": "The local definition quantifies over every vertex v of the finite witness graph, exactly as the phrase every vertex requires.",
+      "scope_and_credit": "Section 1 of Sheffield and Xi supplies this terminology and definition. The later icosahedral Lean certificate is attributed to the TrureTuring declaration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The premise allows a one-vertex edgeless graph and disconnected finite graphs. Nonempty rules out the empty carrier, whose vertexwise equations would hold vacuously for every pair.",
+      "clause": "finite-nonempty-graph-premise",
+      "conclusion": "The existential graph with both counts forms the antecedent of the implication. Its existence triggers the requirement of a Cayley realization of the same pair.",
+      "definitions": "The carrier has Finite and Nonempty witnesses. SimpleGraph supplies a symmetric, irreflexive adjacency relation and the regularity predicate imposes both counts at each vertex.",
+      "dependencies": "Finite, Nonempty and SimpleGraph fix the witness type, while sheffieldXiTriangleRegular supplies the local cardinalities that the witness must satisfy.",
+      "hypotheses": "The finite nonempty convention is stated in the frozen README and archive. The paper uses ordinary simple graphs and reasons with an actual vertex when bounding near-complete neighborhoods.",
+      "nonvacuity": "The edgeless graph on a single vertex witnesses (0,0). The cited upstream result supplies a finite nonempty witness for (5,5) through its icosahedron certificate.",
+      "quantifiers": "For each fixed r and c the premise existentially chooses a vertex type and a graph on that type. The witness may depend on both counts.",
+      "scope_and_credit": "The Lean premise spells out the archived convention for Sheffield and Xi’s general graph realization. The icosahedral witness has separate attribution.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The group order is unrestricted among finite groups, and disconnected Cayley graphs remain allowed. Zero is excluded from S while involutive elements remain permitted.",
+      "clause": "abelian-cayley-hypotheses",
+      "conclusion": "The resulting Cayley graph is required to be sheffieldXiTriangleRegular with the original r and c, so the realization pair is unchanged.",
+      "definitions": "SimpleGraph.addCayley S gives the Cayley adjacency relation. Zero exclusion removes self-loops from the connection convention. Closure under negation implies S = -S because negation is involutive, so reversing the sign of a difference preserves adjacency.",
+      "dependencies": "The connection-set fragment is anchored in frozen Target.lean and the paper context is fixed at Section 4 of arXiv:2507.14473v1.",
+      "hypotheses": "The group is finite and additive abelian, with unrestricted order. The connection set is closed under negation and excludes zero. It may generate a proper subgroup.",
+      "nonvacuity": "The trivial group and empty connection set give an example at (0,0). The pinned theorem rules out all finite abelian Cayley witnesses at (5,5) by applying noCayleyFive at the identity.",
+      "quantifiers": "The consequent existentially chooses a finite carrier B, its AddCommGroup instance, and a connection set S before requiring the same local counts.",
+      "scope_and_credit": "Sheffield and Xi conjecture the finite abelian Cayley conclusion. TrureTuring’s later formal theorem refutes it uniformly for the fixed counterexample pair.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bac7725a0e0b8c844dd14e44dd54fba366eee66fcbe87f252514a20babbc5302",
+  "repository": "lean4human/L4H-20261210-024737-8187-SheffieldXiConjectureOne",
+  "reviewer_operation": "site-review-wOqm0eGvAKx_iCz02KFijVFfIRrL_zD9eWk0awSyUE8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section 1 defines the two local counts, Section 1.1 poses the universal transfer, Section 1.2 describes symmetric connection subsets, and Section 4 repeats the transfer in its finite abelian setting. The four clauses anchor the implication, the two counts, the graph premise and the Cayley consequent to the frozen README and Lean bytes. The natural-number range includes zero, and nonemptiness prevents empty-graph witnesses from making all pairs admissible. The later TrureTuring refutation has the same full scope.",
+  "source_digest": "32a6149282b6a6eb22f8ac509850a44e5b80b4ef0c8db9a175f7f76b23706e1a",
+  "target_id": "proposition"
+}
